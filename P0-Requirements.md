@@ -16,7 +16,7 @@ The store app is a software that helps customers purchase products from your bus
 
 ## Models
 - Customer
-- Location
+- Store
 - Orders
 - Product
 ### Note
