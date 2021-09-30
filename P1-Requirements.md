@@ -35,7 +35,7 @@ The store app is a software that helps customers purchase products from your bus
 * Use code first approach to establish a connection to your DB
 * WebApp should be deployed using Azure App Services
 * A CI/CD pipeline should be established use Github Actions
-* Use ASP.NET MVC for the UI
+* Use ASP.NET Core MVC for the UI
 * DB structure should be 3NF
 * Should have an ER Diagram
 * Code should have xml documentation
@@ -47,6 +47,6 @@ Tech Stack:
 * Xunit
 * Serilog or Nlog
 * Azure 
-* Azure DevOps
-* ASP.NET MVC
+* Github Actions
+* ASP.NET Core MVC
 
