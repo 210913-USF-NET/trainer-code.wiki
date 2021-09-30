@@ -6,7 +6,7 @@ The store app is a software that helps customers purchase products from your bus
 
 ## Functionality:
 * Add a new customer
-* Search customers by name
+* Search customers
 * Display details of an order
 * Place orders to store locations for customers
 * View order history of customer
@@ -34,7 +34,7 @@ The store app is a software that helps customers purchase products from your bus
 * You should use PostgreSQL DB
 * Use code first approach to establish a connection to your DB
 * WebApp should be deployed using Azure App Services
-* A CI/CD pipeline should be established use Azure Pipelines
+* A CI/CD pipeline should be established use Github Actions
 * Use ASP.NET MVC for the UI
 * DB structure should be 3NF
 * Should have an ER Diagram
